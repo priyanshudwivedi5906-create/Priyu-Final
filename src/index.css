@@ -1,0 +1,131 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --priyu-bg: #f6f1e8;
+  --priyu-surface: #fdfaf4;
+  --priyu-surface-muted: #ece3d4;
+  --priyu-border: rgba(24, 61, 45, 0.16);
+  --priyu-text: #111c18;
+  --priyu-text-muted: #46584f;
+  --priyu-accent: #8c286e;
+  --priyu-accent-soft: rgba(140, 40, 110, 0.12);
+  --priyu-forest: #183d2d;
+  --priyu-gold: #b58d46;
+  --priyu-ivory: #f3e9d9;
+  --priyu-magenta: #8c286e;
+}
+
+.dark {
+  color-scheme: dark;
+  --priyu-bg: #111c18;
+  --priyu-surface: #162620;
+  --priyu-surface-muted: #183d2d;
+  --priyu-border: rgba(215, 183, 122, 0.22);
+  --priyu-text: #f3e9d9;
+  --priyu-text-muted: #b7c2ba;
+  --priyu-accent: #d7b77a;
+  --priyu-accent-soft: rgba(215, 183, 122, 0.14);
+  --priyu-forest: #183d2d;
+  --priyu-gold: #d7b77a;
+  --priyu-ivory: #f3e9d9;
+  --priyu-magenta: #8c286e;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--priyu-bg);
+  color: var(--priyu-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.dark body {
+  letter-spacing: 0.008em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* High-contrast accessibility override */
+html.high-contrast {
+  --priyu-border: rgba(34, 211, 238, 0.55);
+}
+
+html.high-contrast:not(.dark) {
+  --priyu-border: rgba(15, 23, 42, 0.55);
+  --priyu-text: #000000;
+  --priyu-text-muted: #1e293b;
+}
+
+html.high-contrast.dark {
+  --priyu-bg: #000000;
+  --priyu-surface: #060a10;
+  --priyu-text: #ffffff;
+  --priyu-text-muted: #cbd5e1;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--priyu-accent);
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}

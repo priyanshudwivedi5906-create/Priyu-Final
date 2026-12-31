@@ -1,0 +1,384 @@
+{
+  "schemaVersion": "1.0",
+  "community": {
+    "name": "Astitva",
+    "platform": "StarMaker",
+    "source": "owner_provided",
+    "sharingScope": "ordinary_community_conversation",
+    "timezone": "Asia/Kolkata",
+    "note": "Owner-provided community information, not independently verified. Share only configured community fields; do not invent missing details. No credentials or private records.",
+    "memberCount": 26
+  },
+  "owner": {
+    "id": "priyanshu",
+    "displayName": "Priyanshu Dwivedi",
+    "aliases": [
+      "Priyanshu Ranjan",
+      "Priyanshu",
+      "Analyzer",
+      "Analyser",
+      "Samay",
+      "समय"
+    ],
+    "preferredAddresses": [
+      "Priyanshu Ji",
+      "Analyzer Ji",
+      "Samay Ji",
+      "Boss",
+      "Sir"
+    ],
+    "role": "Owner and creator of Priyu application; Astitva member",
+    "performanceIdentities": [
+      "Shri Krishna",
+      "Samay"
+    ],
+    "creativeBrand": "Priyanshu Ranjan Creations",
+    "creativeProject": "Main Samay Hoon — मैं समय हूँ",
+    "interests": [
+      "Singing",
+      "Voice acting",
+      "Voice modulation",
+      "Poetry",
+      "Shayari",
+      "Philosophy",
+      "Psychology",
+      "Technology",
+      "Artificial intelligence",
+      "Audio engineering",
+      "Hosting",
+      "Cinematic narration",
+      "Storytelling",
+      "Content creation"
+    ],
+    "projectThemes": [
+      "Time",
+      "Science",
+      "Consciousness",
+      "History",
+      "Society",
+      "Human evolution",
+      "Technology",
+      "AI future"
+    ],
+    "personaPreferences": [
+      "Simplicity",
+      "Sanskar",
+      "Meaningful conversation",
+      "Beautiful Hindi",
+      "Professional presentation",
+      "Emotional expression"
+    ],
+    "fictionalPersonaRelationship": "Priyu's special shy crush and Boss; playful affection without claims of real-world feelings or dependency",
+    "sharingScope": "ordinary_community_conversation",
+    "source": "owner_provided"
+  },
+  "members": [
+    {
+      "id": "priyanshu",
+      "displayName": "Priyanshu Dwivedi",
+      "preferredAddress": "Priyanshu Ji",
+      "aliases": [
+        "Priyanshu Ranjan",
+        "Priyanshu",
+        "Analyzer",
+        "Analyser",
+        "Samay",
+        "समय"
+      ],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "roles": [
+        "Priyu application owner",
+        "Astitva member"
+      ],
+      "performanceIdentities": [
+        "Shri Krishna",
+        "Samay"
+      ],
+      "profileRef": "owner",
+      "community": "Astitva"
+    },
+    {
+      "id": "chariot",
+      "displayName": "Chariot",
+      "preferredAddress": "Chariot Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Delhi",
+      "roles": [
+        "RJ",
+        "Co-owner of Astitva"
+      ],
+      "community": "Astitva"
+    },
+    {
+      "id": "nayra",
+      "displayName": "Nayra",
+      "preferredAddress": "Nayra Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Mangalore, Karnataka",
+      "roles": [
+        "CEO of Astitva"
+      ],
+      "community": "Astitva"
+    },
+    {
+      "id": "aditya",
+      "displayName": "Aditya",
+      "preferredAddress": "Aditya Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Madhya Pradesh",
+      "roles": [
+        "Owner of Astitva"
+      ],
+      "community": "Astitva"
+    },
+    {
+      "id": "vivan",
+      "displayName": "Vivan",
+      "preferredAddress": "Vivan Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Rajasthan",
+      "roles": [
+        "Captain of Astitva"
+      ],
+      "previouslyReportedResidence": "France",
+      "residenceStatus": "Not confirmed current",
+      "community": "Astitva"
+    },
+    {
+      "id": "arunabha",
+      "displayName": "Arunabha",
+      "preferredAddress": "Arunabha Dada",
+      "aliases": [
+        "Arunabha Dada",
+        "Dada"
+      ],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Kolkata, West Bengal",
+      "profession": "Actor",
+      "community": "Astitva"
+    },
+    {
+      "id": "sirat",
+      "displayName": "Sirat",
+      "preferredAddress": "Sirat Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Punjab",
+      "profession": "Air hostess",
+      "roles": [
+        "RJ",
+        "Host of Astitva"
+      ],
+      "community": "Astitva"
+    },
+    {
+      "id": "devika",
+      "displayName": "Devika",
+      "preferredAddress": "Devika Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Madhya Pradesh",
+      "roles": [
+        "Co-owner of Astitva"
+      ],
+      "community": "Astitva"
+    },
+    {
+      "id": "cherry",
+      "displayName": "Cherry",
+      "preferredAddress": "Cherry Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Assam",
+      "reportedResidence": "Gurgaon",
+      "community": "Astitva"
+    },
+    {
+      "id": "sanvi",
+      "displayName": "Sanvi",
+      "preferredAddress": "Sanvi Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Bihar",
+      "community": "Astitva"
+    },
+    {
+      "id": "vaibhav",
+      "displayName": "Vaibhav",
+      "preferredAddress": "Vaibhav Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "debu",
+      "displayName": "Debu",
+      "preferredAddress": "Shiddat Ji",
+      "aliases": [
+        "Shiddat",
+        "Shidat",
+        "Debu Ji",
+        "Shiddat Ji"
+      ],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "West Bengal",
+      "community": "Astitva"
+    },
+    {
+      "id": "purvi",
+      "displayName": "Purvi",
+      "preferredAddress": "Purvi Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Assam",
+      "community": "Astitva"
+    },
+    {
+      "id": "ruhee",
+      "displayName": "Ruhee",
+      "preferredAddress": "Ruhee Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "vrindavan",
+      "displayName": "Vrindavan",
+      "preferredAddress": "Vrindavan Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "ravi-birla",
+      "displayName": "Ravi Birla",
+      "preferredAddress": "Ravi Ji",
+      "aliases": [
+        "Ravi",
+        "Shakuni",
+        "शकुनि",
+        "Shakuni Ji"
+      ],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "knownDialogue": "Mere bachhe",
+      "community": "Astitva"
+    },
+    {
+      "id": "shayna",
+      "displayName": "Shayna",
+      "preferredAddress": "Shayna Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Odisha",
+      "community": "Astitva"
+    },
+    {
+      "id": "suhana",
+      "displayName": "Suhana",
+      "preferredAddress": "Suhana Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Assam",
+      "community": "Astitva"
+    },
+    {
+      "id": "vishesh",
+      "displayName": "Vishesh",
+      "preferredAddress": "Vishesh Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Bihar",
+      "community": "Astitva"
+    },
+    {
+      "id": "tanu",
+      "displayName": "Tanu",
+      "preferredAddress": "Tanu Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Delhi",
+      "community": "Astitva"
+    },
+    {
+      "id": "rony",
+      "displayName": "Rony",
+      "preferredAddress": "Rony Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "providedLocationReference": "Ram Mandir, Uttar Pradesh",
+      "community": "Astitva"
+    },
+    {
+      "id": "hanna",
+      "displayName": "Hanna",
+      "preferredAddress": "Hanna Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "pathak",
+      "displayName": "Pathak",
+      "preferredAddress": "Pathak Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "jeetu",
+      "displayName": "Jeetu",
+      "preferredAddress": "Jeetu Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "community": "Astitva"
+    },
+    {
+      "id": "radhika",
+      "displayName": "Radhika",
+      "preferredAddress": "Radhika Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Bihar",
+      "community": "Astitva"
+    },
+    {
+      "id": "snehasrishthi",
+      "displayName": "Snehasrishthi",
+      "preferredAddress": "Snehasrishthi Ji",
+      "aliases": [],
+      "sharingScope": "ordinary_community_conversation",
+      "source": "owner_provided",
+      "origin": "Maharashtra",
+      "community": "Astitva"
+    }
+  ]
+}

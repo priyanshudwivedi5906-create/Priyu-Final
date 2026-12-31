@@ -1,0 +1,6 @@
+{
+  "name": "PRIYU V9.0",
+  "description": "Autonomous voice-first personal assistant featuring a 3D holographic armored Spatial Resonance Core, customizable Gemini vocal identity, live Google Search & Maps grounding, and expressive performance studio.",
+  "requestFramePermissions": ["microphone", "geolocation", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
